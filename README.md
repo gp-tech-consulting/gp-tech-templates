@@ -17,6 +17,7 @@ Each CSV opens in Excel or imports into GRC tooling. Row 1 is the field structur
 
 - Templates hub: https://www.gp-tech.co.uk/templates/
 - Technical guides: https://www.gp-tech.co.uk/insights/
+- US practice (banks, credit unions, broker-dealers): https://us.gp-tech.co.uk/
 - Contact: hi@gp-tech.co.uk · +44 7967 928551
 
 MIT License — use freely, attribution appreciated.
